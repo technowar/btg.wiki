@@ -1,1 +1,1 @@
-Welcome to the btg wiki!
+# Buanga This Guy
